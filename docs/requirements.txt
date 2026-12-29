@@ -1,0 +1,8 @@
+Sphinx
+nbsphinx
+Pygments
+numpydoc
+sphinx-rtd-theme
+pydata-sphinx-theme
+ipython
+penaltyblog
